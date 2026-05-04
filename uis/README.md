@@ -8,3 +8,7 @@ Each subfolder inside `uis/` must correspond to **one specific user interface** 
 - **Recommendation**: document in this file (or in sub-READMEs) the applications you add, their objective, the technology used, and how to run them.
 
 > _Spanish version: [README.es.md](./README.es.md)._
+
+## Applications
+
+- `application`: Lightweight Supplier Hub UI (HTML/CSS/JS) with supplier listing, client-side filters, supplier creation, rate updates, and status toggle connected to the API.
